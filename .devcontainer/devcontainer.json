@@ -1,0 +1,27 @@
+{
+  "name": "NestJS Dev Container",
+  "dockerFile": "Dockerfile",
+  "context": "..",
+  "workspaceFolder": "/workspace",
+  "settings": {
+    "terminal.integrated.shell.linux": "/usr/bin/zsh"
+  },
+  "postCreateCommand": "npm install",
+  "forwardPorts": [
+    3000
+  ],
+  "remoteUser": "root",
+  "runArgs": [
+    "--init"
+  ],
+  "features": {},
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  }
+}
